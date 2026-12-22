@@ -20,7 +20,7 @@ torch>=2.4,<3
 # before bumping: AutoTokenizer/Trainer/TrainingArguments/AutoModelFor*
 # all still exist, every TrainingArguments parameter this component passes
 # is still accepted, and peft imports cleanly against it.
-transformers>=5.16,<6
+transformers>=5.25.0,<6
 peft>=0.13,<1
 datasets>=2.21,<3
 # >=1.1, not <1. transformers 5.x refuses to build TrainingArguments
