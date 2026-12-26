@@ -1,7 +1,7 @@
-fastapi==0.141.1
-uvicorn[standard]==0.32.0
-mcp==2.2.0
-PyGithub==2.9.1
-python-gitlab==8.5.0
+fastapi==0.168.4
+uvicorn[standard]==0.58.0
+mcp==2.4.1
+PyGithub==2.11.0
+python-gitlab==9.0.1
 # WP-225 lot C: the call-assertion verifier (EdDSA); was only a transitive dependency of mcp.
-PyJWT[crypto]==2.15.0
+PyJWT[crypto]==2.15.1
